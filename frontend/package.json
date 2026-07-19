@@ -1,0 +1,10 @@
+{
+  "name": "pop-ai-frontend",
+  "version": "1.0.0",
+  "description": "Servidor do POP AI Frontend",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.19.2",
+    "compression": "^1.7.4"
+  }
+}

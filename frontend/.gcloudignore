@@ -1,0 +1,21 @@
+# Ignorar arquivos de desenvolvimento
+.gcloudignore
+.git
+.gitignore
+.dart_tool/
+android/
+ios/
+windows/
+linux/
+macos/
+test/
+lib/
+web/
+pubspec.yaml
+pubspec.lock
+node_modules/
+
+# Forçar inclusão da pasta build/web
+!build/
+!build/web/
+!build/web/**
